@@ -1,0 +1,6 @@
+{
+  "name": "Agent Bee",
+  "description": "Advanced Android AI Personal Assistant & Model Manager (Native Kotlin/Jetpack Compose Project + Web Companion)",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

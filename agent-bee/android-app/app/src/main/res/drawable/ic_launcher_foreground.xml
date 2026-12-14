@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer neon green hive hexagon -->
+    <path
+        android:fillColor="#101814"
+        android:pathData="M54,22 L81.7,38 L81.7,70 L54,86 L26.3,70 L26.3,38 Z"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round" />
+    <!-- Translucent neon green wings -->
+    <path
+        android:fillColor="#3339FF14"
+        android:pathData="M39,41 C32,37 29,46 35,51 C40,55 47,51 46,45 Z"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="#3339FF14"
+        android:pathData="M69,41 C76,37 79,46 73,51 C68,55 61,51 62,45 Z"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="1.5" />
+    <!-- Gold bee body -->
+    <path
+        android:fillColor="#FFB800"
+        android:pathData="M54,40 A14,16 0 1,1 53.99,40 Z" />
+    <!-- Bee stripes -->
+    <path
+        android:fillColor="#080A0C"
+        android:pathData="M41.5,52 L66.5,52 L66.5,56.5 L41.5,56.5 Z" />
+    <path
+        android:fillColor="#080A0C"
+        android:pathData="M43.5,61.5 L64.5,61.5 L64.5,65.5 L43.5,65.5 Z" />
+    <!-- Neon core eyes / antennae -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49,41 L44,33 M59,41 L64,33"
+        android:strokeColor="#39FF14"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round" />
+</vector>

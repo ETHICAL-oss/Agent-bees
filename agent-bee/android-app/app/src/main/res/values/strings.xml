@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AGENT BEE</string>
+    <string name="notification_listener_label">Agent Bee Notification Reader</string>
+    <string name="accessibility_service_desc">Allows Agent Bee to type text into authorized app fields and assist with hands-free navigation when explicitly enabled.</string>
+</resources>
